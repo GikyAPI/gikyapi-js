@@ -1,0 +1,56 @@
+{
+  "name": "gikyapi",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency JavaScript & TypeScript SDK for Giky API (gikyapi.com): Seedance 2.5, Kling 4.0, HappyWan, Nano Banana 3, GPT Image 2.5, Veo 3.1 & 54 live AI models.",
+  "license": "MIT",
+  "homepage": "https://gikyapi.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GikyAPI/gikyapi-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GikyAPI/gikyapi-js/issues"
+  },
+  "author": {
+    "name": "Giky API",
+    "email": "support@gikyapi.com",
+    "url": "https://gikyapi.com/"
+  },
+  "main": "./index.mjs",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "default": "./index.mjs"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test ./test.mjs"
+  },
+  "keywords": [
+    "gikyapi",
+    "giky",
+    "ai-api",
+    "ai-video-api",
+    "ai-image-api",
+    "seedance",
+    "kling",
+    "nano-banana",
+    "veo-3",
+    "suno",
+    "mcp",
+    "sdk"
+  ],
+  "dependencies": {}
+}
